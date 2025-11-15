@@ -1,0 +1,53 @@
+h1 {
+    font-size: 45px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.file {
+    background-color: rgb(155, 228, 236);
+    height: 400px;
+    width: 690px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.bmical {
+    background-color: rgb(186, 223, 238);
+    height: 400px;
+    width: 690px;
+    text-align: center;
+    h1 {
+        font-size: 55;
+    
+    .box {
+        display: flex;
+    }
+    
+    }.file {
+        background-color: rgb(155, 228, 236);
+        height: 400px;
+        width: 700px;
+        text-align: center;
+    }
+    
+    .bmical {
+        background-color: rgb(186, 223, 238);
+        height: 400px;
+        width: 700px;
+        text-align: center;
+    }
+}
